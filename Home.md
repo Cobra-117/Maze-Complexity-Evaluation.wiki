@@ -26,6 +26,16 @@ The number of hallways is the number of connections between two points that exis
 
 The value of theses indicators is not always exactly the same at each measurements, so to have to best value as possible I decided to repeat each measurements 10 time and take the average.
 
+The measurements are done with the following hardware:
+- Intel(R) Xeon(R) CPU E5-2667 v3 @ 3.20GHz
+-12 Go RAM
+- QEMU QEMU HARDDISK SCSI Disk Device (ssd disk)
+- NVIDIA GeForce GTX 1080
+
+
+
+
+
 ## Analysis
 
 ![Generation speed](https://iili.io/HNOqxxp.png)
