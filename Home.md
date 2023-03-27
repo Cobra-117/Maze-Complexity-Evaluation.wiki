@@ -58,7 +58,7 @@ The measures for the binary tree algorithm also show something interesting:
 - The value for a 50x50 maze is always 98
 - The value for a 75x75 maze is always 148
 - The value for a 100x100 maze is always 198
-- The value for a 150x150 maze is always 298
+- The value for a 150x150 maze is always 298 
 
 We can suppose that the _O_ solution lenght of a binary tree generated maze is always _O(xy - 2)_ where _x_ is the maze width and _y_ is the maze height
 
