@@ -75,3 +75,13 @@ For the number of hallways, the binary tree algorithm doesn't generate a fixed v
 The sidewinder appears to be the best algorithm to generate a complex maze as it's by far the most complex one, for both solution lenght and complexity, without any significant change on the time needed for generation. However, the binary tree algorithm can also be a good choice in the context of a video game as its solution lenght will always be the same over different generations with the same size. 
 
 To make this evaluation more complete and exhaustive, it could add others maze generation algorithms, such as Randomized Kruskal's algorithm or Randomized Prims's algorithm
+
+**Sources**
+
+[1] : The Complexity and Difficulty of a Maze, Michael Scott McClendon, University of Central Oklahoma
+
+[2]: https://weblog.jamisbuck.org/2011/2/3/maze-generation-sidewinder-algorithm
+
+[3]: https://weblog.jamisbuck.org/2011/2/1/maze-generation-binary-tree-algorithm.html
+
+[4]: http://www.migapro.com/depth-first-search/#:~:text=Depth%2Dfirst%20search%20is%20an,can't%20go%20any%20further.
