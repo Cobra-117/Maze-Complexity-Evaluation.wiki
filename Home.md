@@ -35,3 +35,25 @@ _Generation speed over different size_
 
 This graph represent the generation time of the maze in miliseconds for 3 differents maze sizes: 500x500, 1000x1000 and 1500x1500
 We can observe that the generation speed differences are negligible between the different algorithms: they are all very similar even in very big maze size. We can still observe, that for the bigger sizes, that the sidewinder is slightly more efficient than the depth first search and the sidewinder is slightly more efficient than the binary tree
+
+
+![Solution lenght](https://iili.io/HNOTssf.png)
+_Solution length over different size_
+
+Let's now look at the length of the solution, one of the two criteria of complexity we measure. This graph show the length of the solution (the shortest path between the two endpoints) in number of nodes over different maze sizes. For time and performance saving, the chosen maze size are smaller than the one used for the measuring of generation speed. We can observe that the depth first search algorithm's solution is far longer than the sidewinder's and binary tree's solutions. It reach almost 5000 for a 150x150 maze, while the other two are very similar and don't go higher than a few hundreds. The solutions of the sidewinder generated algorithm seems to be slightly longer than the one of the binary tree generated algorithm, but the difference is not significant.
+
+The measures for the binary tree algorithm also show something interesting: 
+- The value for a 25x25 maze is always 48
+- The value for a 50x50 maze is always 98
+- The value for a 75x75 maze is always 148
+- The value for a 100x100 maze is always 198
+- The value for a 150x150 maze is always 298
+
+We can suppose that the _O_ solution lenght of a binary tree generated maze is always _O(xy - 2)_ where _x_ is the maze width and _y_ is the maze height
+
+![Number of hallways](https://i.postimg.cc/pTBWLnc5/image-2023-03-27-165800765.png)
+_Number of hallways over different size_
+
+Finally, let's look at our second criteria for complexity: the number of hallways (a hallway is a connexion between two nodes). The result are similar, but the differences are lower. The depth first search is still the most complex one, with around 1500 to 2000 hallways for a 150x150 maze. The sidewinder and binary tree are again much lower and very close to each other. 
+
+For the number of hallways, the binary tree algorithm doesn't generate a fixed value as it does for the solution length.
