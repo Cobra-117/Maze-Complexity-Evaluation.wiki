@@ -57,3 +57,9 @@ _Number of hallways over different size_
 Finally, let's look at our second criteria for complexity: the number of hallways (a hallway is a connexion between two nodes). The result are similar, but the differences are lower. The depth first search is still the most complex one, with around 1500 to 2000 hallways for a 150x150 maze. The sidewinder and binary tree are again much lower and very close to each other. 
 
 For the number of hallways, the binary tree algorithm doesn't generate a fixed value as it does for the solution length.
+
+## Conclusion
+
+The sidewinder appears to be the best algorithm to generate a complex maze as it's by far the most complex one, for both solution lenght and complexity, without any significant change on the time needed for generation. However, the binary tree algorithm can also be a good choice in the context of a video game as its solution lenght will always be the same over different generations with the same size. 
+
+To make this evaluation more complete and exhaustive, it could add others maze generation algorithms, such as Randomized Kruskal's algorithm or Randomized Prims's algorithm
