@@ -25,3 +25,13 @@ The lenght of the solution is the number of nodes that the shortest path from on
 The number of hallways is the number of connections between two points that exists in the maze.
 
 The value of theses indicators is not always exactly the same at each measurements, so to have to best value as possible I decided to repeat each measurements 10 time and take the average.
+
+## Analysis
+
+![Generation speed](https://iili.io/HNOqxxp.png)
+
+
+_Generation speed over different size_
+
+This graph represent the generation time of the maze in miliseconds for 3 differents maze sizes: 500x500, 1000x1000 and 1500x1500
+We can observe that the generation speed differences are negligible between the different algorithms: they are all very similar even in very big maze size. We can still observe, that for the bigger sizes, that the sidewinder is slightly more efficient than the depth first search and the sidewinder is slightly more efficient than the binary tree
