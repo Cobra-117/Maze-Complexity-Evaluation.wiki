@@ -80,8 +80,8 @@ To make this evaluation more complete and exhaustive, it could add others maze g
 
 [1] : The Complexity and Difficulty of a Maze, Michael Scott McClendon, University of Central Oklahoma
 
-[2]: https://weblog.jamisbuck.org/2011/2/3/maze-generation-sidewinder-algorithm
+[2] : https://weblog.jamisbuck.org/2011/2/3/maze-generation-sidewinder-algorithm
 
-[3]: https://weblog.jamisbuck.org/2011/2/1/maze-generation-binary-tree-algorithm.html
+[3] : https://weblog.jamisbuck.org/2011/2/1/maze-generation-binary-tree-algorithm.html
 
-[4]: http://www.migapro.com/depth-first-search/#:~:text=Depth%2Dfirst%20search%20is%20an,can't%20go%20any%20further.
+[4] : https://www.migapro.com/depth-first-search/
