@@ -1,4 +1,4 @@
-# Comparison of maze generations algorithm in Unity
+# Comparison of maze generation algorithm in Unity
 ## Introduction
 A maze can be defined as a network of paths and hedges, designed as a puzzle through which one has to find a way. 
 
@@ -7,8 +7,8 @@ In more scientific terms, we can also represent it as a graph finite amount of i
 A connection between two points is called a hallway. A node connected to only one hallway is called a dead-end.
 
 **Evaluation proposal:** 
-Evaluation of differents maze generating algorithm on Unity 2D
-The mazes will be generated on Unity tilemaps for rendering. I will evaluate and compare the generation speed, as well as the complexity on differents maze generation algorithms. The test algorithms will be : 
+Evaluation of different maze generating algorithm on Unity 2D
+The mazes will be generated on Unity tilemaps for rendering. I will evaluate and compare the generation speed, as well as the complexity on different maze generation algorithms. The tested algorithms will be : 
 - Sidewinder Algorithm
 - Depth first search
 - Binary Tree Algorithm
@@ -16,20 +16,20 @@ The mazes will be generated on Unity tilemaps for rendering. I will evaluate and
 ## Implementation and evaluation methodology
 The algorithms are implemented in the Unity game engine, and the generated mazes are displayed in the game view using tilemaps. To implement the algorithms, I used a tutorial for each of them _[2],[3],[4]_ explaining how the algorithm works and how to implement it.
 
-The evalution of the generation speed can be done very simply by adding a timer between the beginning and the end of the generation.
+The evaluation of the generation speed can be done very simply by adding a timer between the beginning and the end of the generation.
 
-The evaluation of the complexity is more complex, as there is not universal indicator of a maze complexity. However, by defining maze as a graph of interconnected nodes, we can create two relevants criterias: the lenght of the solution and the number of hallways. 
+The evaluation of the complexity is more complex, as there is no universal indicator of a maze complexity. However, by defining maze as a graph of interconnected nodes, we can create two relevant criterias: the length of the solution and the number of hallways. 
 
-The lenght of the solution is the number of nodes that the shortest path from one endpoint to another pass trough. 
+The length of the solution is the number of nodes that the shortest path from one endpoint to another pass trough. 
 
-The number of hallways is the number of connections between two points that exists in the maze.
+The number of hallways is the number of connections between two points that exist in the maze.
 
-The value of theses indicators is not always exactly the same at each measurements, so to have to best value as possible I decided to repeat each measurements 10 time and take the average.
+The value of theses indicators is not always exactly the same at each measurement, so to have to best value as possible I decided to repeat each measurements 10 times and take the average.
 
 The measurements are done with the following hardware:
 - Intel(R) Xeon(R) CPU E5-2667 v3 @ 3.20GHz
 -12 Go RAM
-- QEMU QEMU HARDDISK SCSI Disk Device (ssd disk)
+- QEMU QEMU HARDDISK SCSI Disk Device (SSD disk)
 - NVIDIA GeForce GTX 1080
 
 
@@ -43,15 +43,15 @@ The measurements are done with the following hardware:
 
 _Generation speed over different size_
 
-This graph represent the generation time of the maze in miliseconds for 3 differents maze sizes: 500x500, 1000x1000 and 1500x1500
+This graph represents the generation time of the maze in milliseconds for 3 different maze sizes: 500x500, 1000x1000 and 1500x1500
 We can observe that the generation speed differences are negligible between the different algorithms: they are all very similar even in very big maze size. We can still observe, that for the bigger sizes, that the sidewinder is slightly more efficient than the depth first search and the sidewinder is slightly more efficient than the binary tree
 
 
-![Solution lenght](https://iili.io/HNOEzf1.png)
+![Solution length](https://iili.io/HNOEzf1.png)
 
 _Solution length over different size_
 
-Let's now look at the length of the solution, one of the two criteria of complexity we measure. This graph show the length of the solution (the shortest path between the two endpoints) in number of nodes over different maze sizes. For time and performance saving, the chosen maze size are smaller than the one used for the measuring of generation speed. We can observe that the depth first search algorithm's solution is far longer than the sidewinder's and binary tree's solutions. It reach almost 5000 for a 150x150 maze, while the other two are very similar and don't go higher than a few hundreds. The solutions of the sidewinder generated algorithm seems to be slightly longer than the one of the binary tree generated algorithm, but the difference is not significant.
+Let's now look at the length of the solution, one of the two criteria of complexity we measure. This graph shows the length of the solution (the shortest path between the two endpoints) in number of nodes over different maze sizes. For time and performance saving, the chosen maze sizes are smaller than the one used for the measuring of generation speed. We can observe that the depth first search algorithm's solution is far longer than the sidewinder's and binary tree's solutions. It reaches almost 5000 for a 150x150 maze, while the other two are very similar and don't go higher than a few hundreds. The solutions of the sidewinder generated algorithm seem to be slightly longer than the one of the binary tree generated algorithm, but the difference is not significant.
 
 The measures for the binary tree algorithm also show something interesting: 
 - The value for a 25x25 maze is always 48
@@ -66,13 +66,13 @@ We can suppose that the _O_ solution lenght of a binary tree generated maze is a
 
 _Number of hallways over different size_
 
-Finally, let's look at our second criteria for complexity: the number of hallways (a hallway is a connexion between two nodes). The result are similar, but the differences are lower. The depth first search is still the most complex one, with around 1500 to 2000 hallways for a 150x150 maze. The sidewinder and binary tree are again much lower and very close to each other. 
+Finally, let's look at our second criteria for complexity: the number of hallways (a hallway is a connexion between two nodes). The results are similar, but the differences are lower. The depth first search is still the most complex one, with around 1500 to 2000 hallways for a 150x150 maze. The sidewinder and binary tree are again much lower and very close to each other. 
 
 For the number of hallways, the binary tree algorithm doesn't generate a fixed value as it does for the solution length.
 
 ## Conclusion
 
-The sidewinder appears to be the best algorithm to generate a complex maze as it's by far the most complex one, for both solution lenght and complexity, without any significant change on the time needed for generation. However, the binary tree algorithm can also be a good choice in the context of a video game as its solution lenght will always be the same over different generations with the same size. 
+The sidewinder appears to be the best algorithm to generate a complex maze as it's by far the most complex one, for both solution length and complexity, without any significant change on the time needed for generation. However, the binary tree algorithm can also be a good choice in the context of a video game as its solution length will always be the same over different generations with the same size. 
 
 To make this evaluation more complete and exhaustive, it could add others maze generation algorithms, such as Randomized Kruskal's algorithm or Randomized Prims's algorithm
 
